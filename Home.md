@@ -1,1 +1,1 @@
-Welcome to the WutheringWavesTool wiki!
+左侧选取具体教程
